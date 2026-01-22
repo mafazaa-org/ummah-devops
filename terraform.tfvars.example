@@ -1,0 +1,13 @@
+# DigitalOcean API Token
+# Get your token from: https://cloud.digitalocean.com/account/api/tokens
+do_token = "your-digitalocean-api-token-here"
+
+# MongoDB Atlas Connection String
+# Format: mongodb+srv://username:password@cluster.mongodb.net/database?retryWrites=true&w=majority
+mongodb_connection_string = "your-mongodb-atlas-connection-string-here"
+
+# GitHub Repository Configuration (Optional)
+# Format: owner/repository-name
+# Leave empty if not using GitHub deployment
+github_repo = "your-username/your-repo-name"
+
